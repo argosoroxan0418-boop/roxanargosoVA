@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Roxan Argoso virtual assistant</title>
+<meta name="claude:search" content="Portfolio website for Roxan Argoso, a virtual assistant in the Philippines with a hotel reception background. Visitors see her skills as hotel key tags, real title and thumbnail work, experience, certificates and a tools section with a reception bell, then write her a message. Soft teal, slate and beige with a large cafe photo. Also: VA portfolio, freelancer site, personal website.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Roxan Argoso is a virtual assistant with a background in hospitality and customer service.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Belleza&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--wall:#b4cccb;--shirt:#dccbbd;--slate:#1d3a45;--deep:#122831;--paper:#fff;--ink:#142a33;--soft:#48616a;--line:#cfdcdc}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;color-scheme:light;background:var(--paper);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Belleza,"Gill Sans",Optima,sans-serif;font-weight:400;line-height:1.06;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,4.8vw,54px)}h3{font-size:25px}p{margin:0}a{color:inherit}img{max-width:100%;height:auto;display:block}
+.band{padding-block:clamp(52px,7vw,96px);padding-inline:max(18px,calc((100vw - 1180px)/2),4vw)}
+.lead{max-width:58ch;margin-top:14px;color:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 24px;border:2px solid var(--slate);border-radius:24px;background:var(--slate);color:#fff;font:600 17px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:transparent;color:var(--slate)}.cta{display:flex;flex-wrap:wrap;gap:12px}
+:focus-visible{outline:3px solid #1f7ae0;outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--wall)}
+.say{padding:22px 5% clamp(36px,5vw,64px) max(18px,calc((100vw - 1180px)/2),4vw);display:flex;flex-direction:column}
+nav{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:center}nav b{font:400 25px Belleza,sans-serif;margin-right:auto}
+nav a{text-decoration:none;font-weight:500;padding:10px 0}nav a:hover{text-decoration:underline}
+.hero h1{font-size:clamp(44px,6vw,78px);line-height:1;margin-top:auto;padding-top:44px}
+.say>p{font-size:19px;max-width:43ch;margin:20px 0 28px}.say .cta{margin-bottom:auto}
+.pic{width:100%;height:100%;min-height:660px;max-height:820px;object-fit:cover;object-position:45% 50%}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.pic{min-height:0;height:auto;aspect-ratio:1/1}.hero h1{padding-top:34px}nav a:not(.k){display:none}}
+@keyframes rise{from{opacity:0;transform:translateY(26px)}}
+@keyframes open{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+.hero h1,.say>p,.say .cta{animation:rise .8s cubic-bezier(.2,.8,.3,1) backwards}.say>p{animation-delay:.15s}.say .cta{animation-delay:.3s}
+.pic{animation:open 1.1s cubic-bezier(.7,0,.2,1) backwards}
+.btn{transition:transform .2s}.btn:hover{transform:translateY(-2px)}.btn:active{transform:none}
+</style>
+<header class="hero" id="top">
+  <div class="say">
+    <nav aria-label="Main"><b>Roxan Argoso</b><a href="#skills">Skills</a><a href="#work">Work</a><a href="#about">About</a><a href="#tools">Tools</a><a class="k" href="#contact">Contact</a></nav>
+    <h1>The friendly front desk for your business</h1>
+    <p>I'm Rox, a virtual assistant with 4 to 5 years of experience and a background in hospitality and customer service. I answer inquiries, manage bookings and keep things organized.</p>
+    <div class="cta"><a class="btn" href="#contact">Message Rox</a><a class="btn alt" href="#work">See recent work</a></div>
+  </div>
+  <img class="pic" src="rox.jpg" width="703" height="728" alt="Roxan Argoso taking a phone call at a cafe table">
+</header>
+
+<style>
+.rack{background:var(--slate);color:#fff}.rack .lead{color:#d3e2e2}
+.keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 26px;margin-top:48px}
+.key{position:relative;padding-top:34px}
+.key::before{content:"";position:absolute;top:0;left:50%;margin-left:-13px;width:26px;height:52px;border:4px solid #d9a955;border-radius:13px}
+.key>div{background:var(--shirt);color:var(--ink);border-radius:26px 26px 10px 10px;padding:44px 24px 26px;height:100%;text-align:center;position:relative}
+.key>div::before{content:"";position:absolute;top:12px;left:50%;margin-left:-9px;width:18px;height:18px;border-radius:50%;background:var(--slate)}
+.key::after{content:"";position:absolute;top:26px;left:50%;margin-left:-13px;width:26px;height:26px;border:4px solid #d9a955;border-top:0;border-radius:0 0 13px 13px;clip-path:inset(0 50% 0 0)}
+.key p{margin-top:8px;font-size:16px}
+@keyframes swing{0%{transform:rotate(0)}15%{transform:rotate(3.2deg)}35%{transform:rotate(-2.4deg)}55%{transform:rotate(1.5deg)}75%{transform:rotate(-.7deg)}100%{transform:rotate(0)}}
+.key{transform-origin:50% 0}.key.go{animation:swing 1.5s ease-in-out var(--d,0s)}
+@media(max-width:860px){.keys{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:540px){.keys{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band rack" id="skills">
+  <h2>Pick up a key, hand me the task</h2>
+  <p class="lead">Nine areas I can look after for you, from the inbox to the weekly report.</p>
+  <div class="keys" id="keys"></div>
+</section>
+
+<style>
+.ttl{margin-top:40px;border-top:2px solid var(--ink)}
+.ttl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:6px 40px;padding:18px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.ttl del{color:var(--soft);text-decoration-color:#8aa5a8}.ttl ins{text-decoration:none;font:400 clamp(21px,2.3vw,27px)/1.2 Belleza,sans-serif}
+.ttl del{text-decoration:none}.ttl del span{background:linear-gradient(#5f8086,#5f8086) 0 55%/100% 2px no-repeat;transition:background-size .7s ease-out}
+.ttl ins span{background:linear-gradient(var(--shirt),var(--shirt)) 0 88%/100% .42em no-repeat;transition:background-size .9s .55s ease-out}
+.ttl .wait span{background-size:0 2px}.ttl .wait ins span{background-size:0 .42em}
+.ttl .h{padding:10px 0;font-weight:600}
+.th{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:22px}.th img{width:100%;border-radius:10px}
+h3.s{margin-top:52px}
+@media(max-width:640px){.ttl div,.th{grid-template-columns:minmax(0,1fr)}.ttl .h{display:none}}
+</style>
+<section class="band" id="work">
+  <h2>Clearer titles for a finance YouTube channel</h2>
+  <p class="lead">I reviewed the channel's low-performing videos in a tracking sheet, noted views, watch time and click rate, and rewrote the titles for approval. These five were approved.</p>
+  <div class="ttl" id="ttl"><div class="h"><span>Before</span><span>My revision</span></div></div>
+  <h3 class="s">Thumbnails from the same project</h3>
+  <div class="th"><img src="t1.jpg" width="800" height="533" alt="YouTube thumbnail: Financial Calculator, Mortgage Problem"><img src="t2.jpg" width="800" height="533" alt="YouTube thumbnail: Finance Tutorial, Present Value Annuities"></div>
+</section>
+
+<style>
+.about{background:#e6eeee}
+.g{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:44px 72px}
+.g .t p{margin-top:16px;max-width:56ch}
+.list{list-style:none;margin:16px 0 0;padding:0}.list li{padding:13px 0;border-bottom:1px solid #bccfcf}.list b{font-weight:600;display:block}
+@media(max-width:760px){.g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+  <div class="g">
+    <div class="t"><h2>Hi, I'm Rox</h2>
+      <p>I'm a reliable and friendly virtual assistant with 4 to 5 years of experience, especially in administrative tasks. Working in hospitality taught me to handle inquiries, manage bookings and keep things organized.</p>
+      <p>I'm detail-oriented, easy to work with, and ready to support you with email management, scheduling, customer service and more. My goal is to make your daily operations smoother and stress free.</p>
+      <h3 class="s">Education</h3>
+      <ul class="list"><li><b>STI College Rosario</b>Senior high, 2017 to 2019</li><li><b>Western Colleges Incorporated</b>Secondary, 2013 to 2017</li><li><b>Balsahan Elementary School</b>Primary, 2007 to 2013</li></ul></div>
+    <div><h3>Work experience</h3>
+      <ul class="list"><li><b>Pru Life UK assistant</b></li><li><b>Social media manager</b>Instagram</li><li><b>YouTube analysis</b></li><li><b>Hotel receptionist</b></li><li><b>Intern, Healing Through Reading</b>Certificate of recognition, August 2025</li></ul></div>
+  </div>
+</section>
+
+<style>
+.kit{background:var(--wall)}.kit .g{grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);align-items:center}
+.kit .lead{color:var(--ink)}
+.bell{display:block;margin-top:28px;padding:6px;border:0;background:none;color:inherit;font:600 16px Figtree,sans-serif;text-align:center;cursor:pointer}
+.bell svg{display:block;width:190px;height:auto;margin-bottom:8px}
+.dome{transform-origin:100px 104px}.ring .dome{animation:ding .7s ease-out}.ring .knob{animation:press .3s ease-out}
+.wave{opacity:0}.ring .wave{animation:wave .8s ease-out}
+@keyframes ding{20%{transform:rotate(4deg)}40%{transform:rotate(-3.5deg)}60%{transform:rotate(2deg)}80%{transform:rotate(-1deg)}}
+@keyframes press{40%{transform:translateY(7px)}}
+@keyframes wave{0%{opacity:0}30%{opacity:1}100%{opacity:0}}
+.kit dl{margin:0}.kit dl div{display:grid;grid-template-columns:170px minmax(0,1fr);gap:8px 20px;padding:18px 0;border-top:1px solid #8fb0af;align-items:center}
+.kit dt{font:400 22px/1.1 Belleza,sans-serif}.kit dd{margin:0;display:flex;flex-wrap:wrap;gap:10px}
+.kit dd span{background:#fff;padding:9px 18px;border-radius:20px;font-weight:500;transition:transform .2s,background .2s,color .2s}
+.kit dd span:hover{transform:translateY(-4px);background:var(--slate);color:#fff}
+.hid dd span{opacity:0}.pop dd span{animation:pop .55s cubic-bezier(.3,1.6,.5,1) calc(.25s + var(--i)*55ms) backwards}
+@keyframes pop{from{opacity:0;transform:translateY(34px) scale(.5)}}
+@media(max-width:760px){.kit .g{grid-template-columns:minmax(0,1fr)}}@media(max-width:520px){.kit dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band kit" id="tools">
+  <div class="g"><div><h2>Tools I use</h2><p class="lead">Already set up and ready to work with yours.</p>
+    <button class="bell" id="bell" type="button"><svg viewBox="0 0 200 140" aria-hidden="true">
+      <g class="wave" fill="none" stroke="#1d3a45" stroke-width="4" stroke-linecap="round"><path d="M24 62Q14 40 30 20M176 62Q186 40 170 20"/><path d="M8 68Q-4 36 16 8M192 68Q204 36 184 8"/></g>
+      <g class="dome"><g class="knob"><rect x="94" y="22" width="12" height="20" fill="#a97b2e"/><ellipse cx="100" cy="21" rx="15" ry="8" fill="#d9a955"/></g>
+      <path d="M36 104C36 62 64 38 100 38s64 24 64 66z" fill="#d9a955"/><path d="M128 44c22 10 36 31 36 60h-26c2-26-1-46-10-60z" fill="#b98a3c"/><path d="M54 90c3-18 13-31 27-37" fill="none" stroke="#f6dca4" stroke-width="7" stroke-linecap="round"/></g>
+      <rect x="24" y="104" width="152" height="12" rx="6" fill="#a97b2e"/><rect x="34" y="116" width="132" height="14" rx="4" fill="#1d3a45"/></svg>Ring the bell</button></div>
+  <dl id="kit"></dl></div>
+</section>
+
+<style>
+.cert{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px;margin-top:34px}figure{margin:0}
+.cert img{width:100%;aspect-ratio:800/566;object-fit:cover;border-radius:8px;border:1px solid var(--line)}figcaption{margin-top:14px;color:var(--soft)}figcaption b{display:block;font-weight:600;color:var(--ink)}
+.also{margin-top:36px;font:400 clamp(23px,2.6vw,31px)/1.25 Belleza,sans-serif}
+@media(max-width:640px){.cert{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="certificates">
+  <h2>Training and recognition</h2>
+  <div class="cert"><figure><img src="cert1.jpg" alt="VA Bar certificate of attendance for Roxan Argoso"><figcaption><b>VA Bar, Intermediate Training Course</b>Social media management, lead generation, graphic design, email marketing and administration. May 2025.</figcaption></figure>
+  <figure><img src="cert2.jpg" alt="Healing Through Reading certificate of recognition for Roxan Argoso"><figcaption><b>Healing Through Reading, internship</b>Recognized for dedication and hard work. August 2025.</figcaption></figure></div>
+  <p class="also">Also awarded Employee of the Month and Stand Out Performer.</p>
+</section>
+
+<style>
+.contact{background:var(--shirt)}.contact .t>p{max-width:42ch}
+.mail{display:block;margin-top:20px;font:400 clamp(22px,2.6vw,30px) Belleza,sans-serif;overflow-wrap:anywhere}
+form{display:grid;gap:18px}form label{display:grid;gap:6px;font-weight:600}
+input,select,textarea{font:16px Figtree,sans-serif;min-height:48px;padding:10px 14px;border-radius:10px;border:2px solid var(--slate);background:#fff;color:var(--ink);width:100%}
+fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}legend{font-weight:600;margin-bottom:8px;padding:0}
+fieldset label{display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;border:2px solid var(--slate);border-radius:22px;font-weight:500;cursor:pointer}
+fieldset label:has(:checked){background:var(--slate);color:#fff}fieldset input{width:18px;height:18px;min-height:0;accent-color:var(--wall)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}#say:empty{display:none}
+footer{background:var(--deep);color:#fff;padding:22px max(18px,calc((100vw - 1180px)/2),4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section class="band contact" id="contact">
+  <div class="g"><div class="t"><h2>How can I help you today?</h2>
+    <p>Tell me what is taking up your time and I'll reply with how I can take it on.</p>
+    <a class="mail" href="mailto:argosoroxan0418@gmail.com">argosoroxan0418@gmail.com</a><a class="mail" style="margin-top:8px" href="tel:+639554115585">+63 955 411 5585</a>
+    <p>Naic, Cavite, Philippines</p></div>
+  <form id="f">
+    <div class="two"><label for="who">Your name<input id="who" autocomplete="name" required></label>
+    <label for="hrs">Hours needed<select id="hrs"><option>Not sure yet</option><option>Under 10 a week</option><option>10 to 20 a week</option><option>20 to 40 a week</option><option>Full time</option></select></label></div>
+    <fieldset><legend>I need help with</legend><label for="c1"><input type="checkbox" id="c1" value="email and calendar">Email and calendar</label><label for="c2"><input type="checkbox" id="c2" value="customer service">Customer service</label><label for="c3"><input type="checkbox" id="c3" value="social media">Social media</label><label for="c4"><input type="checkbox" id="c4" value="YouTube support">YouTube support</label><label for="c5"><input type="checkbox" id="c5" value="research and reports">Research and reports</label></fieldset>
+    <label for="more">Anything else<textarea id="more" rows="4" placeholder="Your business, the tools you use, when you want to start"></textarea></label>
+    <div class="cta"><button class="btn" type="submit">Open in my email app</button><button class="btn alt" type="button" id="copy">Copy message</button></div>
+    <p id="say" role="status"></p>
+  </form></div>
+</section>
+<footer><span>Roxan Argoso, virtual assistant</span><a href="#top">Back to top</a></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+$('keys').innerHTML=[
+['Administrative management','Email, files, data entry and daily admin kept in order.'],
+['Client communication','Inquiries answered politely, with follow-ups that go out on time.'],
+['Executive support','Calendar, reminders and errands handled so you can focus.'],
+['Social media management','Posts planned, written and scheduled, with Canva graphics.'],
+['Project coordination','Tasks, owners and due dates tracked in Asana.'],
+['Meeting coordination','Invites, agendas and notes prepared for every call.'],
+['Research and reporting','Facts and numbers gathered into a clear, simple report.'],
+['Marketing strategy','Content ideas and titles based on what your numbers show.'],
+['Workflow optimization','Repeated tasks turned into simple steps and templates.']
+].map(([a,b])=>`<div class="key"><div><h3>${a}</h3><p>${b}</p></div></div>`).join('');
+
+$('ttl').insertAdjacentHTML('beforeend',[
+['Solve the EBIT Breakeven Point in 5 minutes!','Stop Confusing EBIT Breakeven: Master It in 5 Minutes'],
+['$17 Billion to $0 overnight: What happened to SVB?','The SVB Crisis: A Perfect Storm That Wiped Out $17B'],
+['Simple vs Compound Interest with Interest-on-interest','Compound Interest vs Simple Interest: Which Grows Faster?'],
+['Calculate Stock Using Dividend Discount Model','The Easiest Way to Value Dividend Stocks (DDM Explained)'],
+['What is Consumer and Producer Surplus?','Consumer and Producer Surplus Made Easy']
+].map(([a,b])=>`<div><del><span>${a}</span></del><ins><span>${b}</span></ins></div>`).join(''));
+
+let n=0;
+$('kit').innerHTML=[
+['AI assistants','ChatGPT,Claude'],
+['Office and admin','Google Workspace,Microsoft 365,Asana,Grammarly'],
+['Communication','Slack,Discord,WhatsApp'],
+['Design and leads','Canva,Apollo.io'],
+['Social media','Instagram,Facebook,TikTok,YouTube,Pinterest,LinkedIn']
+].map(([a,b])=>`<div><dt>${a}</dt><dd>${b.split(',').map(t=>`<span style="--i:${n++}">${t}</span>`).join('')}</dd></div>`).join('');
+const ring=()=>{const b=$('bell'),k=$('kit');b.classList.remove('ring');k.classList.remove('pop','hid');void b.offsetWidth;b.classList.add('ring');k.classList.add('pop')};
+$('bell').addEventListener('click',ring);
+
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&'IntersectionObserver' in window){
+  const keys=[...document.querySelectorAll('.key')],rows=[...document.querySelectorAll('.ttl div:not(.h)')];
+  const swing=(k,d)=>{if(k.classList.contains('go'))return;k.style.setProperty('--d',d+'s');k.classList.add('go')};
+  keys.forEach(k=>{k.addEventListener('animationend',()=>k.classList.remove('go'));k.addEventListener('pointerenter',()=>swing(k,0));k.addEventListener('click',()=>swing(k,0))});
+  rows.forEach(x=>x.classList.add('wait'));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);
+    const i=keys.indexOf(e.target);i<0?e.target.classList.remove('wait'):swing(e.target,(i%3)*.12)}),{threshold:.6});
+  [...keys,...rows].forEach(x=>io.observe(x));
+  $('kit').classList.add('hid');
+  const bo=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){bo.disconnect();ring()}},{threshold:.25});bo.observe($('kit'));
+}
+
+const M='argosoroxan0418@gmail.com';
+const msg=()=>{const w=[...document.querySelectorAll('fieldset :checked')].map(c=>c.value).join(', ');
+  return `Hi Rox,\n\nI'm looking for a virtual assistant${w?' to help with: '+w:''}.\nHours: ${$('hrs').value}\n${$('more').value?'\n'+$('more').value+'\n':''}\n${$('who').value}`};
+$('f').addEventListener('submit',e=>{e.preventDefault();
+  const a=document.createElement('a');a.href='mailto:'+M+'?subject='+encodeURIComponent('Virtual assistant enquiry')+'&body='+encodeURIComponent(msg());a.click();
+  $('say').textContent='If no email window opened, use Copy message and send it to '+M+'.'});
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(msg());$('say').textContent='Copied. Paste it into an email to '+M+'.'}catch(e){$('say').textContent='Copying was blocked. Please write to '+M+'.'}});
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
